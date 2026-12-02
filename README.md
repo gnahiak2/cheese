@@ -1,4 +1,4 @@
-# Let Us Cheese
+# cheese
 
 A Slack bot that adds the custom emoji reaction `:let-us-cheese:` to every
 message that mentions **cheese** (case-insensitive, so "Cheese!", "cheeses",

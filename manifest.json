@@ -1,0 +1,37 @@
+  {
+    "display_information": {
+      "name": "Let Us Cheese",
+      "description": "Reacts with :let-us-cheese: to any message that mentions cheese.",
+      "background_color": "#f2c744"
+    },
+    "features": {
+      "bot_user": {
+        "display_name": "let-us-cheese",
+        "always_online": false
+      }
+    },
+    "oauth_config": {
+      "scopes": {
+        "bot": [
+          "channels:history",
+          "groups:history",
+          "im:history",
+          "mpim:history",
+          "reactions:write"
+        ]
+      }
+    },
+    "settings": {
+      "event_subscriptions": {
+        "bot_events": [
+          "message.channels",
+          "message.groups",
+          "message.im",
+          "message.mpim"
+        ]
+      },
+      "socket_mode_enabled": true,
+      "org_deploy_enabled": false,
+      "is_hosted": false
+    }
+  }

@@ -1,0 +1,6 @@
+services:
+  cheese:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    # Socket Mode connects outbound, so no ports are published.
